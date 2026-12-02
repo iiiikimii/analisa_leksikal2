@@ -1,0 +1,5 @@
+jumlah = 0
+untuk i dari 1 sampai 3:
+    jumlah = jumlah + i
+akhir
+cetak jumlah
